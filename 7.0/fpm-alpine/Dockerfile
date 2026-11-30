@@ -48,8 +48,8 @@ RUN set -ex; \
     apk add --no-cache --no-network --virtual .limesurvey-phpext-rundeps $runDeps; \
     apk del --no-cache --no-network .build-deps
 
-ARG version="7.12.0+261124"
-ARG sha256_checksum="ffc79897c8453087475a33e4da72ec80a0a45aa72535f284c3008383911113bf"
+ARG version="7.12.1+261125"
+ARG sha256_checksum="9ceb0554cda0165a6dcafd65ba04c34a55c9a09b6d879949f74c119b77c4d0ae"
 ARG archive_url="https://github.com/LimeSurvey/LimeSurvey/archive/refs/tags/${version}.tar.gz"
 ARG USER=www-data
 ENV LIMESURVEY_VERSION=$version

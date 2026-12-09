@@ -71,8 +71,8 @@ RUN set -ex; \
         apt-get purge -y --auto-remove -o APT::AutoRemove::RecommendsImportant=false; \
         rm -rf /var/lib/apt/lists/*
 
-ARG version="7.13.0+261130"
-ARG sha256_checksum="94312c9421fabc162be6cec604f9a95b4307839fb6b7d244af1a9d6c84d8ab2b"
+ARG version="7.13.1+261203"
+ARG sha256_checksum="098449179b018f76f62eeb00e11fad33737f5de9f0e9b76c24fe762972cde62f"
 ARG archive_url="https://github.com/LimeSurvey/LimeSurvey/archive/refs/tags/${version}.tar.gz"
 ARG USER=www-data
 ENV LIMESURVEY_VERSION=$version

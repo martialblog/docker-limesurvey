@@ -84,8 +84,8 @@ RUN a2enmod headers rewrite remoteip; \
 # Use the default production configuration
 RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"
 
-ARG version="7.15.0+261215"
-ARG sha256_checksum="e2f1ce2bb767b7846df725bba1897758db59f1a939493b431f98dafe078af803"
+ARG version="7.15.1+261217"
+ARG sha256_checksum="5136f1451e05dcbf691f36f8af73a124993ba71fff7906952751df024f2d562a"
 ARG archive_url="https://github.com/LimeSurvey/LimeSurvey/archive/refs/tags/${version}.tar.gz"
 ARG USER=www-data
 ARG LISTEN_PORT=8080
